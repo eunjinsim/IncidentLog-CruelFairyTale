@@ -1,0 +1,14 @@
+package game.core;
+
+/** 화면(상태 머신의 노드). TITLE → PROLOGUE → FIELD → INTERVIEW → INTERROGATION ⇄ FIELD → ACCUSE → NEWSPAPER → (오답) DETECTIVE_FATE → RESULT */
+public enum Screen {
+    TITLE,
+    PROLOGUE,
+    FIELD,
+    INTERVIEW,
+    INTERROGATION,
+    ACCUSE,
+    NEWSPAPER,
+    DETECTIVE_FATE,
+    RESULT
+}

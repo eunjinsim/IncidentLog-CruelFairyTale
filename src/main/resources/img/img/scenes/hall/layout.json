@@ -1,0 +1,193 @@
+[
+ {
+  "id": "H4",
+  "file": "clue_H4_silver_ring.png",
+  "x": 431,
+  "y": 385,
+  "w": 34,
+  "h": 36,
+  "kind": "clue",
+  "name": "은고리",
+  "desc": "은고리에 새겨진 문양은 왕자의 것이다.",
+  "cover": "cover_petals"
+ },
+ {
+  "id": "H1",
+  "file": "clue_H1_glove.png",
+  "x": 124,
+  "y": 494,
+  "w": 54,
+  "h": 56,
+  "kind": "clue",
+  "name": "왕자의 장갑",
+  "desc": "왕자의 장갑. 매 문양이 수놓여 있다."
+ },
+ {
+  "id": "H5",
+  "file": "clue_H5_dance_card.png",
+  "x": 1173,
+  "y": 401,
+  "w": 54,
+  "h": 61,
+  "kind": "clue",
+  "name": "댄스 카드",
+  "desc": "\"은고리를 보이면 왕자도 거절하지 못한다. 드리젤라와 혼인시키자\"",
+  "cover": "cover_chair"
+ },
+ {
+  "id": "H2",
+  "file": "clue_H2_guestbook.png",
+  "x": 60,
+  "y": 417,
+  "w": 66,
+  "h": 55,
+  "kind": "clue",
+  "name": "방명록",
+  "desc": "아나스타샤가 홀을 한참 비운 기록이 있다."
+ },
+ {
+  "id": "D_fan",
+  "file": "decoy_fan.png",
+  "x": 960,
+  "y": 477,
+  "w": 58,
+  "h": 63,
+  "kind": "decoy",
+  "name": "레이스 부채",
+  "text": "무도회에서 흔히 쓰는 부채다. 사건과는 관계없어 보인다."
+ },
+ {
+  "id": "D_mask",
+  "file": "decoy_mask.png",
+  "x": 675,
+  "y": 376,
+  "w": 44,
+  "h": 49,
+  "kind": "decoy",
+  "name": "가면",
+  "text": "가면무도회의 흔적일 뿐이다."
+ },
+ {
+  "id": "D_handkerchief",
+  "file": "decoy_handkerchief.png",
+  "x": 358,
+  "y": 498,
+  "w": 46,
+  "h": 42,
+  "kind": "decoy",
+  "name": "손수건",
+  "text": "누군가 흘린 손수건이다. 특별한 점은 없다."
+ },
+ {
+  "id": "D_candle",
+  "file": "decoy_candle.png",
+  "x": 268,
+  "y": 282,
+  "w": 48,
+  "h": 46,
+  "kind": "decoy",
+  "name": "타다 남은 초",
+  "text": "밤새 타다 꺼진 초다."
+ },
+ {
+  "id": "cover_chair",
+  "file": "cover_chair.png",
+  "x": 1148,
+  "y": 370,
+  "w": 100,
+  "h": 120,
+  "kind": "cover"
+ },
+ {
+  "id": "cover_petals",
+  "kind": "cover",
+  "file": "cover_petals_1.png",
+  "stages": [
+   "cover_petals_1.png",
+   "cover_petals_2.png",
+   "cover_petals_3.png",
+   "cover_petals_4.png"
+  ],
+  "lines": [
+   "꽃잎을 조금 걷어 냈다.",
+   "꽃잎 사이로 무언가 반짝인다.",
+   "꽃잎을 치우자 은반지가 드러났다."
+  ],
+  "x": 392,
+  "y": 372,
+  "w": 112,
+  "h": 62
+ },
+ {
+  "id": "S_fireplace",
+  "kind": "spot",
+  "x": 233,
+  "y": 320,
+  "w": 115,
+  "h": 145,
+  "text": "벽난로의 불씨가 아직 따뜻하다. 다른 흔적은 없다."
+ },
+ {
+  "id": "S_mirror",
+  "kind": "spot",
+  "x": 238,
+  "y": 105,
+  "w": 75,
+  "h": 200,
+  "text": "금테 거울에 텅 빈 홀이 비친다."
+ },
+ {
+  "id": "S_throne",
+  "kind": "spot",
+  "x": 568,
+  "y": 290,
+  "w": 135,
+  "h": 90,
+  "text": "왕좌 두 개. 앉은 흔적은 없다."
+ },
+ {
+  "id": "S_curtain_r",
+  "kind": "spot",
+  "x": 753,
+  "y": 230,
+  "w": 105,
+  "h": 170,
+  "text": "오른쪽 문 커튼. 뒤에는 아무것도 없다."
+ },
+ {
+  "id": "S_window_l",
+  "kind": "spot",
+  "x": 28,
+  "y": 40,
+  "w": 120,
+  "h": 330,
+  "text": "창밖으로 정원이 보인다. 창은 잠겨 있다."
+ },
+ {
+  "id": "S_window_r",
+  "kind": "spot",
+  "x": 1108,
+  "y": 40,
+  "w": 145,
+  "h": 330,
+  "text": "창문에 김이 서려 있다."
+ },
+ {
+  "id": "S_dais",
+  "kind": "spot",
+  "x": 483,
+  "y": 380,
+  "w": 315,
+  "h": 55,
+  "text": "계단 위에 꽃잎이 흩어져 있다."
+ },
+ {
+  "id": "S_chandelier",
+  "kind": "spot",
+  "x": 560,
+  "y": 0,
+  "w": 160,
+  "h": 110,
+  "text": "샹들리에의 초가 거의 다 탔다."
+ }
+]

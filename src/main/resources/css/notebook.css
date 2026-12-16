@@ -1,0 +1,34 @@
+.nb-scroll, .nb-scroll .viewport {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+.nb-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 6;
+    -fx-padding: 0;
+}
+.nb-scroll .scroll-bar .track,
+.nb-scroll .scroll-bar .track-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.nb-scroll .scroll-bar .thumb {
+    -fx-background-color: #8C6434;
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+}
+.nb-scroll .scroll-bar .increment-button,
+.nb-scroll .scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+    -fx-background-color: transparent;
+}
+.nb-scroll .scroll-bar .increment-arrow,
+.nb-scroll .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+.nb-scroll .corner {
+    -fx-background-color: transparent;
+}

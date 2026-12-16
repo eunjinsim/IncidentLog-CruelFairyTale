@@ -1,0 +1,14 @@
+[
+  { "id": "CINDERELLA", "name": "신데렐라",
+    "intro": "계모의 집안일을 도맡아 온 의붓딸. 오랫동안 계모에게 학대받았고, 쥐와 새들과 친하다.",
+    "portrait": "suspect/suspect_cinderella.png", "alibiId": "A_CIN" },
+  { "id": "ANASTASIA", "name": "아나스타샤",
+    "intro": "계모의 큰딸이자 신데렐라의 의붓언니. 무도회에서 왕자의 눈에 들기를 바랐다.",
+    "portrait": "suspect/suspect_anastasia.png", "alibiId": "A_ANA" },
+  { "id": "DRIZELLA", "name": "드리젤라",
+    "intro": "계모의 작은딸. 어머니의 총애를 한 몸에 받았고, 씀씀이가 헤프다는 소문이 있다.",
+    "portrait": "suspect/suspect_drigella.png", "alibiId": "A_DRI" },
+  { "id": "PRINCE", "name": "왕자",
+    "intro": "무도회를 연 왕국의 왕자. 무도회에서 만난 소녀를 애타게 찾고 있다.",
+    "portrait": "suspect/suspect_prince.png", "alibiId": "A_PRI" }
+]
