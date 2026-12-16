@@ -5,6 +5,8 @@
 
 ## 실행 방법
 
+더블클릭으로 실행하려면 `run.bat`(JDK 17 이상 필요).
+
 필요한 것: JDK 17 이상(이 프로젝트는 JDK 25에서 확인). Maven은 포함된 Maven Wrapper를 쓴다.
 
 ```powershell
